@@ -4,9 +4,11 @@
 
 <br />
 
-<a href="https://josephinesantander.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit_site-5eead4?style=for-the-badge&labelColor=0b1020" alt="Visit Josephine's portfolio" /></a>
-<a href="https://www.linkedin.com/in/josephine-santander-796883357"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Connect with Josephine on LinkedIn" /></a>
-<a href="https://github.com/josntndr?tab=followers"><img src="https://img.shields.io/github/followers/josntndr?style=for-the-badge&logo=github&label=Follow&color=fb7185&labelColor=0b1020" alt="Follow josntndr on GitHub" /></a>
+<a href="https://josephinesantander.vercel.app" title="Visit Josephine's portfolio"><strong>PORTFOLIO</strong></a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/josephine-santander-796883357" title="Connect with Josephine on LinkedIn">LINKEDIN</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/josntndr?tab=followers" title="Follow josntndr on GitHub">FOLLOW</a>
 
 </div>
 
@@ -14,11 +16,7 @@
 
 I’m a creative developer and interface designer from the Philippines, turning ideas into useful digital products through thoughtful UX, clean frontend work, and AI-assisted workflows.
 
-<img src="./assets/profile-strip.svg" alt="Based in Imus, Cavite; studying at FEU Institute of Technology; currently designing, building, and shipping" width="100%" />
-
-## Leadership
-
-<img src="./assets/leadership.svg" alt="Leadership experience across FEU Tech ACM, JPCS FEU Tech, and FEU Tech CS Expo" width="100%" />
+<img src="./assets/profile-strip.svg" alt="Profile details: based in Imus, Cavite, Philippines; studying at FEU Institute of Technology; current mode: designing, building, and shipping" width="100%" />
 
 ## Creative Toolkit
 
