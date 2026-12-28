@@ -22,7 +22,7 @@ I’m a creative developer and interface designer from the Philippines, turning 
 
 <div align="center">
 
-<sub><strong>FRONTEND &amp; INTERFACE</strong></sub>
+<sub><strong>FRONTEND &amp; MOBILE</strong></sub>
 <br /><br />
 
 ![HTML5](https://img.shields.io/badge/HTML5-0b1020?style=for-the-badge&logo=html5&logoColor=fb7185)
@@ -30,8 +30,12 @@ I’m a creative developer and interface designer from the Philippines, turning 
 ![JavaScript](https://img.shields.io/badge/JavaScript-0b1020?style=for-the-badge&logo=javascript&logoColor=facc15)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b1020?style=for-the-badge&logo=typescript&logoColor=60a5fa)
 ![React](https://img.shields.io/badge/React-0b1020?style=for-the-badge&logo=react&logoColor=5eead4)
+![React Native](https://img.shields.io/badge/React_Native-0b1020?style=for-the-badge&logo=react&logoColor=61dafb)
+![Expo](https://img.shields.io/badge/Expo-0b1020?style=for-the-badge&logo=expo&logoColor=ffffff)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b1020?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
 ![Vite](https://img.shields.io/badge/Vite-0b1020?style=for-the-badge&logo=vite&logoColor=a78bfa)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0b1020?style=for-the-badge&logo=bootstrap&logoColor=7952b3)
+![Chart.js](https://img.shields.io/badge/Chart.js-0b1020?style=for-the-badge&logo=chartdotjs&logoColor=ff6384)
 
 <br />
 
@@ -40,21 +44,37 @@ I’m a creative developer and interface designer from the Philippines, turning 
 
 ![PHP](https://img.shields.io/badge/PHP-0b1020?style=for-the-badge&logo=php&logoColor=a78bfa)
 ![Python](https://img.shields.io/badge/Python-0b1020?style=for-the-badge&logo=python&logoColor=5eead4)
+![Node.js](https://img.shields.io/badge/Node.js-0b1020?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-0b1020?style=for-the-badge&logo=express&logoColor=ffffff)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0b1020?style=for-the-badge&logo=fastapi&logoColor=34d399)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1020?style=for-the-badge&logo=postgresql&logoColor=60a5fa)
+![MySQL](https://img.shields.io/badge/MySQL-0b1020?style=for-the-badge&logo=mysql&logoColor=4479a1)
+![SQLite](https://img.shields.io/badge/SQLite-0b1020?style=for-the-badge&logo=sqlite&logoColor=74c0fc)
+![Prisma](https://img.shields.io/badge/Prisma-0b1020?style=for-the-badge&logo=prisma&logoColor=5a67d8)
+![Supabase](https://img.shields.io/badge/Supabase-0b1020?style=for-the-badge&logo=supabase&logoColor=3fcf8e)
+
+<br />
+
+<sub><strong>AI &amp; ENGINEERING</strong></sub>
+<br /><br />
+
+<a href="https://openai.com/" title="OpenAI"><img src="./assets/openai-badge.svg?v=2" alt="OpenAI" /></a>
+![Anthropic](https://img.shields.io/badge/Anthropic-0b1020?style=for-the-badge&logo=anthropic&logoColor=d97757)
+![Docker](https://img.shields.io/badge/Docker-0b1020?style=for-the-badge&logo=docker&logoColor=38bdf8)
+![Git](https://img.shields.io/badge/Git-0b1020?style=for-the-badge&logo=git&logoColor=fb923c)
+![GitHub](https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=ffffff)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b1020?style=for-the-badge&logo=githubactions&logoColor=2088ff)
+![C++](https://img.shields.io/badge/C%2B%2B-0b1020?style=for-the-badge&logo=cplusplus&logoColor=00599c)
+![CMake](https://img.shields.io/badge/CMake-0b1020?style=for-the-badge&logo=cmake&logoColor=064f8c)
 
 <br />
 
 <sub><strong>DESIGN &amp; WORKFLOW</strong></sub>
 <br /><br />
 
-![Git](https://img.shields.io/badge/Git-0b1020?style=for-the-badge&logo=git&logoColor=fb923c)
-![GitHub](https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=ffffff)
-![Docker](https://img.shields.io/badge/Docker-0b1020?style=for-the-badge&logo=docker&logoColor=38bdf8)
 <a href="https://antigravity.google/" title="Google Antigravity"><img src="./assets/antigravity-badge.svg" alt="Google Antigravity" /></a>
 ![Figma](https://img.shields.io/badge/Figma-0b1020?style=for-the-badge&logo=figma&logoColor=fb7185)
 <a href="https://www.canva.com/" title="Canva"><img src="./assets/canva-badge.svg?v=2" alt="Canva" /></a>
-<a href="https://openai.com/" title="OpenAI"><img src="./assets/openai-badge.svg?v=2" alt="OpenAI" /></a>
 
 </div>
 
