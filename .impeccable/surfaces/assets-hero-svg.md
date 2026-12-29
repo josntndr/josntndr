@@ -18,12 +18,12 @@ Constraints: keep images static and readable in GitHub's README; preserve factua
 
 THESIS: Make the profile read as a clear introduction from a designer who builds: identify Josephine, show her promise, let developers scan her focus and profile details, then lead to the portfolio. Refuse dark faux-dashboard panels and decorative process widgets.
 
-OWN-WORLD: A cool white studio release sheet, deep blue-black ink, one teal accent, crisp rules, and generous blank space. Typography carries the identity; labels use a compact sans style, with no simulated interface panels or colored cards.
+OWN-WORLD: A near-white editorial release sheet with deep ink, cobalt, and one yellow punctuation mark. Use bold system sans typography, crisp rules, and generous space. The oversized JS mark is poster-like artwork; avoid simulated interface panels and dashboard widgets.
 
 STORY: The visitor sees Josephine's identity and role, reads her existing promise, scans location, education, current mode, and focus areas, then reaches the portfolio link.
 
-FIRST VIEWPORT: A 1200 by 390 hero, followed by the README heading and summary, then a 1200 by 150 unboxed information strip. Put portfolio, LinkedIn, and GitHub links below in that order.
+FIRST VIEWPORT: A 1200 by 390 hero with the identity and role at the top, a large two-line promise on the left, and a cobalt JS mark on the right. Put the blue portfolio CTA first below the hero, followed by LinkedIn and GitHub. The README heading, summary, and unboxed profile strip follow.
 
-FORM: Candidate 7, the grounded studio release sheet; seed:3f9a6db8e7766817.
+FORM: Bold asymmetric editorial poster, built from verified profile copy and a typographic initials mark.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

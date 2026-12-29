@@ -4,11 +4,11 @@
 
 <br />
 
-<a href="https://josephinesantander.vercel.app" title="Visit Josephine's portfolio"><strong>PORTFOLIO</strong></a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/josephine-santander-796883357" title="Connect with Josephine on LinkedIn">LINKEDIN</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/josntndr?tab=followers" title="Follow josntndr on GitHub">FOLLOW</a>
+<a href="https://josephinesantander.vercel.app" title="Visit Josephine's portfolio"><img src="./assets/hero-portfolio.svg" alt="View my portfolio" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/josephine-santander-796883357" title="Connect with Josephine on LinkedIn"><img src="./assets/hero-linkedin.svg" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://github.com/josntndr?tab=followers" title="Follow Josephine on GitHub"><img src="./assets/hero-follow.svg" alt="Follow on GitHub" /></a>
 
 </div>
 
