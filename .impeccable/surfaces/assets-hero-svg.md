@@ -18,12 +18,12 @@ Constraints: keep images static and readable in GitHub's README; preserve factua
 
 THESIS: Make the profile read as a clear introduction from a designer who builds: identify Josephine, show her promise, let developers scan her focus and profile details, then lead to the portfolio. Refuse dark faux-dashboard panels and decorative process widgets.
 
-OWN-WORLD: A near-white editorial release sheet with deep ink, cobalt, and one yellow punctuation mark. Use bold system sans typography, crisp rules, and generous space. The oversized JS mark is poster-like artwork; avoid simulated interface panels and dashboard widgets.
+OWN-WORLD: A premium dark developer studio: navy-black canvas, slate surfaces, soft off-white text, a blue-to-violet accent, and amber only for the star. Use a quiet grid, thin low-opacity borders, and a restrained glow. Keep every panel and button dark.
 
 STORY: The visitor sees Josephine's identity and role, reads her existing promise, scans location, education, current mode, and focus areas, then reaches the portfolio link.
 
-FIRST VIEWPORT: A 1200 by 390 hero with the identity and role at the top, a large two-line promise on the left, and a cobalt JS mark on the right. Put the blue portfolio CTA first below the hero, followed by LinkedIn and GitHub. The README heading and summary lead into a framed, three-column profile strip with numbered labels.
+FIRST VIEWPORT: A 1280 by 420 banner with identity and role at the top, the two-line promise on the left, and a tilted dark glass JS card on the right. Place the filled blue-violet portfolio button first below it, followed by dark LinkedIn and GitHub buttons at the same height. The README heading and summary lead into the three-column profile strip.
 
-FORM: Bold asymmetric editorial poster, built from verified profile copy and a typographic initials mark.
+FORM: Dark editorial studio header with generous spacing, static effects, and exact supplied copy.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

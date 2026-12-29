@@ -1,38 +1,66 @@
-<svg width="1200" height="390" viewBox="0 0 1200 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" text-rendering="geometricPrecision">
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" text-rendering="geometricPrecision">
   <title id="title">Josephine Santander — creative developer and interface designer</title>
-  <desc id="desc">A bold, light portfolio introduction with a cobalt monogram, Josephine's focus areas, and a portfolio link below.</desc>
+  <desc id="desc">A dark studio portfolio banner with a blue-violet headline, a layered JS glass card, and three focus tags.</desc>
 
-  <rect width="1200" height="390" fill="#FAFAFA"/>
-  <rect x="1.5" y="1.5" width="1197" height="387" fill="none" stroke="#111827" stroke-width="3"/>
+  <defs>
+    <linearGradient id="accentGradient" x1="72" y1="0" x2="810" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="glassSurface" x1="913" y1="90" x2="1155" y2="327" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2438"/>
+      <stop offset="1" stop-color="#121827"/>
+    </linearGradient>
+    <radialGradient id="monogramGlow" cx="0" cy="0" r="1" gradientTransform="translate(1040 212) rotate(90) scale(180 245)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="0.58" stop-color="#7C3AED" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0B0F1A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.1" stroke-width="0.7"/>
+    </pattern>
+  </defs>
 
-  <text x="70" y="56" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="0.55">JOSEPHINE SANTANDER</text>
-  <text x="1130" y="55" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0.65" text-anchor="end">CREATIVE DEVELOPER  /  INTERFACE DESIGNER</text>
-  <path d="M70 79H1130" stroke="#111827" stroke-width="2"/>
+  <rect width="1280" height="420" fill="#0B0F1A"/>
+  <rect width="1280" height="420" fill="url(#grid)" opacity="0.38"/>
+  <rect x="1.5" y="1.5" width="1277" height="417" rx="18" stroke="#334155" stroke-opacity="0.55" stroke-width="2"/>
+  <ellipse cx="1040" cy="212" rx="245" ry="180" fill="url(#monogramGlow)"/>
 
-  <rect x="70" y="101" width="52" height="5" fill="#2563EB"/>
-  <text x="70" y="130" fill="#2563EB" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="1.6">IDEAS INTO INTERFACES</text>
-  <text x="70" y="190" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="-2.1">Clear ideas.</text>
-  <text x="70" y="252" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="-2.1">Thoughtful interfaces.</text>
-  <text x="72" y="287" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400">Designing useful digital products from first sketch to final ship.</text>
+  <text x="72" y="62" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="0.75">JOSEPHINE SANTANDER</text>
+  <text x="1208" y="62" fill="#AAB6C8" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0.75" text-anchor="end">CREATIVE DEVELOPER / INTERFACE DESIGNER</text>
+  <path d="M72 88H1208" stroke="#334155" stroke-opacity="0.8" stroke-width="1.5"/>
+  <path d="M72 111H130" stroke="url(#accentGradient)" stroke-width="4"/>
 
-  <path d="M70 319H1130" stroke="#CBD5E1" stroke-width="1.5"/>
-  <path d="M70 319H173" stroke="#2563EB" stroke-width="3"/>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" letter-spacing="0.8">
-    <rect x="70" y="343" width="8" height="8" fill="#2563EB"/>
-    <text x="90" y="353" fill="#111827">PRODUCT UX</text>
-    <path d="M240 337V360" stroke="#94A3B8" stroke-width="1.5"/>
-    <rect x="270" y="343" width="8" height="8" fill="#2563EB"/>
-    <text x="290" y="353" fill="#111827">FRONTEND</text>
-    <path d="M418 337V360" stroke="#94A3B8" stroke-width="1.5"/>
-    <rect x="448" y="343" width="8" height="8" fill="#2563EB"/>
-    <text x="468" y="353" fill="#111827">AI WORKFLOWS</text>
+  <text x="72" y="142" fill="#60A5FA" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="1.8">IDEAS INTO INTERFACES</text>
+  <text x="72" y="211" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-2.2">Clear ideas.</text>
+  <text x="72" y="279" fill="url(#accentGradient)" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-2.2">Thoughtful interfaces.</text>
+  <text x="74" y="315" fill="#C3CCDA" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400">Designing useful digital products from first sketch to final ship.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="1.1">
+    <rect x="72" y="352" width="142" height="38" rx="19" fill="#151B2B" stroke="#3B82F6" stroke-opacity="0.48"/>
+    <text x="143" y="376" fill="#E2E8F0" text-anchor="middle">PRODUCT UX</text>
+    <rect x="230" y="352" width="142" height="38" rx="19" fill="#151B2B" stroke="#475569" stroke-opacity="0.72"/>
+    <text x="301" y="376" fill="#E2E8F0" text-anchor="middle">FRONTEND</text>
+    <rect x="388" y="352" width="166" height="38" rx="19" fill="#151B2B" stroke="#7C3AED" stroke-opacity="0.55"/>
+    <text x="471" y="376" fill="#E2E8F0" text-anchor="middle">AI WORKFLOWS</text>
   </g>
 
-  <rect x="872" y="143" width="238" height="164" fill="#111827"/>
-  <rect x="852" y="123" width="238" height="164" fill="#2563EB"/>
-  <text x="873" y="153" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="1.8">DESIGN  ×  CODE</text>
-  <path d="M873 166H1057" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8"/>
-  <text x="870" y="264" fill="#FFFFFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="-10">JS</text>
-  <rect x="1066" y="104" width="46" height="46" fill="#FACC15" stroke="#111827" stroke-width="2"/>
-  <path d="M1089 114L1092.7 124.3L1103 128L1092.7 131.7L1089 142L1085.3 131.7L1075 128L1085.3 124.3L1089 114Z" fill="#111827"/>
+  <g transform="rotate(-5 1040 208)">
+    <rect x="922" y="104" width="260" height="238" rx="22" fill="#080D18" fill-opacity="0.9" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.5"/>
+    <rect x="910" y="92" width="260" height="238" rx="22" fill="url(#glassSurface)" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.5"/>
+    <path d="M928 103H1152" stroke="#E2E8F0" stroke-opacity="0.1" stroke-width="1.2"/>
+    <text x="940" y="128" fill="#D5DDEC" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="1.7">DESIGN × CODE</text>
+    <path d="M940 145H1140" stroke="#64748B" stroke-opacity="0.58" stroke-width="1.2"/>
+
+    <g stroke="#60A5FA" stroke-opacity="0.16" stroke-width="1.5" fill="none">
+      <path d="M937 171H982M937 182H1000M937 193H970"/>
+      <path d="M1082 171L1122 195L1082 219L1044 195L1082 171Z"/>
+      <path d="M1082 171V219M1044 195H1122"/>
+    </g>
+    <text x="1040" y="267" fill="#F1F5F9" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="116" font-weight="900" letter-spacing="-9" text-anchor="middle">JS</text>
+    <path d="M940 288H1140" stroke="#64748B" stroke-opacity="0.52" stroke-width="1.2"/>
+    <text x="1040" y="310" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" text-anchor="middle">CREATIVE DEVELOPER</text>
+  </g>
+
+  <path d="M1174 76L1178.8 90.2L1193 95L1178.8 99.8L1174 114L1169.2 99.8L1155 95L1169.2 90.2L1174 76Z" fill="#FACC15"/>
 </svg>
