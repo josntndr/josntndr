@@ -2,12 +2,12 @@
 version: 1
 slug: "assets-hero-svg"
 primary_target: "assets/hero.svg"
-related_targets: ["README.md","assets/profile-strip.svg"]
+related_targets: ["README.md","assets/about-section.svg"]
 ---
 
 # GitHub profile introduction
 
-Scope: the opening section in README.md, including its hero, location/education/current-mode strip, and top link row.
+Scope: the opening section in README.md, including its hero, top link row, and About Me composition.
 Mode: Persuade.
 Audience: developers visiting Josephine Santander's GitHub profile.
 Job: understand her role and focus, then visit her portfolio first.
@@ -22,7 +22,7 @@ OWN-WORLD: A premium dark developer studio: navy-black canvas, slate surfaces, s
 
 STORY: The visitor sees Josephine's identity and role, reads her existing promise, scans location, education, current mode, and focus areas, then reaches the portfolio link.
 
-FIRST VIEWPORT: A 1280 by 420 banner with identity and role at the top, the two-line promise on the left, and a tilted dark glass JS card on the right. Place the filled blue-violet portfolio button first below it, followed by dark LinkedIn and GitHub buttons at the same height. The README heading and summary lead into the three-column profile strip.
+FIRST VIEWPORT: A 1280 by 420 banner with identity and role at the top, the two-line promise on the left, and a tilted dark glass JS card on the right. Place the filled blue-violet portfolio button first below it, followed by dark LinkedIn and GitHub buttons at the same height. Follow with a 1280 by 480 dark About Me composition containing its heading, intro, and three profile cards.
 
 FORM: Dark editorial studio header with generous spacing, static effects, and exact supplied copy.
 

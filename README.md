@@ -12,11 +12,7 @@
 
 </div>
 
-## Hello, I'm Josephine
-
-I’m a creative developer and interface designer from the Philippines, turning ideas into useful digital products through thoughtful UX, clean frontend work, and AI-assisted workflows.
-
-<img src="./assets/profile-strip.svg" alt="Profile details: based in Imus, Cavite, Philippines; studying at FEU Institute of Technology; current mode: designing, building, and shipping" width="100%" />
+<img src="./assets/about-section.svg" alt="Hello, I'm Josephine. I’m a creative developer and interface designer from the Philippines, turning ideas into useful digital products through thoughtful UX, clean frontend work, and AI-assisted workflows. 01 Based in: Imus, Cavite, Philippines. 02 Studying at: FEU Institute of Technology. 03 Current mode: Designing · Building · Shipping." width="100%" />
 
 ## Creative Toolkit
 

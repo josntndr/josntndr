@@ -1,0 +1,75 @@
+<svg width="1280" height="480" viewBox="0 0 1280 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" text-rendering="geometricPrecision">
+  <title id="title">About Josephine Santander</title>
+  <desc id="desc">Hello, I'm Josephine. I’m a creative developer and interface designer from the Philippines, turning ideas into useful digital products through thoughtful UX, clean frontend work, and AI-assisted workflows. 01 Based in: Imus, Cavite, Philippines. 02 Studying at: FEU Institute of Technology. 03 Current mode: Designing · Building · Shipping.</desc>
+
+  <defs>
+    <linearGradient id="accentGradient" x1="72" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <radialGradient id="cardGlow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#3B82F6" stop-opacity="0.2"/>
+      <stop offset="0.56" stop-color="#7C3AED" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#0B0F1A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="aboutGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#64748B" stroke-opacity="0.11" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="480" fill="#0B0F1A"/>
+  <rect width="1280" height="480" fill="url(#aboutGrid)" opacity="0.38"/>
+  <rect x="1.5" y="1.5" width="1277" height="477" rx="18" stroke="#334155" stroke-opacity="0.5" stroke-width="2"/>
+
+  <text x="72" y="98" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.8">
+    <tspan fill="#F8FAFC">Hello, I'm </tspan><tspan fill="url(#accentGradient)">Josephine</tspan>
+  </text>
+  <path d="M72 120H215" stroke="url(#accentGradient)" stroke-width="4" stroke-linecap="round"/>
+
+  <g fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400">
+    <text x="72" y="162">I’m a creative developer and interface designer from the Philippines, turning ideas into</text>
+    <text x="72" y="190">useful digital products through thoughtful UX, clean frontend work, and AI-assisted workflows.</text>
+  </g>
+
+  <ellipse cx="252" cy="346" rx="214" ry="145" fill="url(#cardGlow)"/>
+  <ellipse cx="640" cy="346" rx="214" ry="145" fill="url(#cardGlow)"/>
+  <ellipse cx="1028" cy="346" rx="214" ry="145" fill="url(#cardGlow)"/>
+
+  <g>
+    <rect x="72" y="228" width="360" height="220" rx="20" fill="#151B2B" stroke="#475569" stroke-opacity="0.62" stroke-width="1.2"/>
+    <path d="M94 229H410" stroke="url(#accentGradient)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M104 319H400" stroke="#475569" stroke-opacity="0.56" stroke-width="1.2"/>
+    <path d="M105 264C97.8 264 92 269.8 92 277.2C92 286.4 105 300 105 300S118 286.4 118 277.2C118 269.8 112.2 264 105 264Z" stroke="url(#accentGradient)" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="105" cy="277" r="3.5" stroke="#60A5FA" stroke-width="1.7"/>
+    <text x="141" y="291" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="0.8">
+      <tspan fill="#60A5FA">01</tspan><tspan fill="#F8FAFC"> BASED IN</tspan>
+    </text>
+    <text x="104" y="361" fill="#E2E8F0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Imus, Cavite, Philippines</text>
+  </g>
+
+  <g>
+    <rect x="460" y="228" width="360" height="220" rx="20" fill="#151B2B" stroke="#475569" stroke-opacity="0.62" stroke-width="1.2"/>
+    <path d="M482 229H798" stroke="url(#accentGradient)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M492 319H788" stroke="#475569" stroke-opacity="0.56" stroke-width="1.2"/>
+    <path d="M493 276L510 267L527 276L510 285L493 276Z" stroke="url(#accentGradient)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M499 280V290C505.5 294.8 514.5 294.8 521 290V280M527 276V288" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="540" y="291" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="0.8">
+      <tspan fill="#60A5FA">02</tspan><tspan fill="#F8FAFC"> STUDYING AT</tspan>
+    </text>
+    <text x="492" y="361" fill="#E2E8F0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">FEU Institute of Technology</text>
+  </g>
+
+  <g>
+    <rect x="848" y="228" width="360" height="220" rx="20" fill="#151B2B" stroke="#475569" stroke-opacity="0.62" stroke-width="1.2"/>
+    <path d="M870 229H1186" stroke="url(#accentGradient)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M880 319H1176" stroke="#475569" stroke-opacity="0.56" stroke-width="1.2"/>
+    <path d="M884 267L874 277L884 287M906 267L916 277L906 287M900 263L890 291" stroke="url(#accentGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="924" y="291" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="0.8">
+      <tspan fill="#60A5FA">03</tspan><tspan fill="#F8FAFC"> CURRENT MODE</tspan>
+    </text>
+    <circle cx="1124" cy="283" r="9" fill="#3B82F6" fill-opacity="0.11" stroke="#3B82F6" stroke-opacity="0.42" stroke-width="1.2"/>
+    <circle cx="1124" cy="283" r="4" fill="#60A5FA"/>
+    <text x="880" y="361" fill="#E2E8F0" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Designing · Building · Shipping</text>
+    <path d="M1177 247L1182 262L1197 267L1182 272L1177 287L1172 272L1157 267L1172 262L1177 247Z" fill="#FACC15"/>
+  </g>
+</svg>
