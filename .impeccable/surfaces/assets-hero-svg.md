@@ -11,18 +11,18 @@ Scope: the opening section in README.md, including its hero, top link row, and A
 Mode: Persuade.
 Audience: developers visiting Josephine Santander's GitHub profile.
 Job: understand her role and focus, then visit her portfolio first.
-Proof: use only the supplied personal copy, location and school details, focus line, JS monogram, and public links.
+Proof: use only the supplied personal copy, location and school details, focus line, and public links.
 Constraints: keep images static and readable in GitHub's README; preserve factual copy and link destinations; add no project claims or metrics.
 
 ## Direction contract
 
 THESIS: Make the profile read as a clear introduction from a designer who builds: identify Josephine, show her promise, let developers scan her focus and profile details, then lead to the portfolio. Refuse dark faux-dashboard panels and decorative process widgets.
 
-OWN-WORLD: A flat personal editorial header on solid charcoal-navy (#0D1117), with off-white primary text, muted-gray secondary text, and one blue accent (#4C8DFF). Keep the JS monogram plain with open space around it. Use no gradients, glows, glass, grid, sparkles, pill shapes, or decorative code lines.
+OWN-WORLD: A flat personal editorial header on solid charcoal-navy (#0D1117), with off-white primary text, muted-gray secondary text, and one blue accent (#4C8DFF). Leave generous open space on the right. Use no gradients, glows, glass, grid, sparkles, pill shapes, or decorative code lines.
 
 STORY: The visitor reads Josephine's personal greeting, school and location, how she likes to work, and her focus line, then can visit the portfolio.
 
-FIRST VIEWPORT: A 1280 by 420 flat dark banner with the exact personal copy left-aligned and a plain blue JS monogram on the right. Place the portfolio, LinkedIn, and GitHub links below as square-cornered buttons. The separate About Me composition follows.
+FIRST VIEWPORT: A 1280 by 420 flat dark banner with the exact personal copy left-aligned and generous open space on the right. Place the portfolio, LinkedIn, and GitHub links below as square-cornered buttons. The separate About Me composition follows.
 
 FORM: Spacious, left-aligned, flat personal header with exact supplied copy and no decorative effects.
 

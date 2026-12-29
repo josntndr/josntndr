@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Hi, I'm Josephine Santander. I study at FEU Institute of Technology and I live in Imus, Cavite. I like taking an idea from a first sketch to a working screen. UX · Frontend · AI-assisted workflows. JS monogram." width="100%" />
+<img src="./assets/hero.svg" alt="Hi, I'm Josephine Santander. I study at FEU Institute of Technology and I live in Imus, Cavite. I like taking an idea from a first sketch to a working screen. UX · Frontend · AI-assisted workflows." width="100%" />
 
 <br />
 
