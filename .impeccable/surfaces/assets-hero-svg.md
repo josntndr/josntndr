@@ -22,7 +22,7 @@ OWN-WORLD: A near-white editorial release sheet with deep ink, cobalt, and one y
 
 STORY: The visitor sees Josephine's identity and role, reads her existing promise, scans location, education, current mode, and focus areas, then reaches the portfolio link.
 
-FIRST VIEWPORT: A 1200 by 390 hero with the identity and role at the top, a large two-line promise on the left, and a cobalt JS mark on the right. Put the blue portfolio CTA first below the hero, followed by LinkedIn and GitHub. The README heading, summary, and unboxed profile strip follow.
+FIRST VIEWPORT: A 1200 by 390 hero with the identity and role at the top, a large two-line promise on the left, and a cobalt JS mark on the right. Put the blue portfolio CTA first below the hero, followed by LinkedIn and GitHub. The README heading and summary lead into a framed, three-column profile strip with numbered labels.
 
 FORM: Bold asymmetric editorial poster, built from verified profile copy and a typographic initials mark.
 
