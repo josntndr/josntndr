@@ -1,6 +1,6 @@
 <svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" text-rendering="geometricPrecision">
   <title id="title">Hi, I'm Josephine Santander.</title>
-  <desc id="desc">Studying at FEU Institute of Technology · based in Imus, Cavite. I enjoy turning first sketches into useful, working screens. UX · Frontend · AI-assisted workflows.</desc>
+  <desc id="desc">Studying at FEU Institute of Technology · based in Imus, Cavite. I enjoy turning first sketches into useful, working screens.</desc>
 
   <rect width="1280" height="420" fill="#0D1117"/>
 
@@ -10,5 +10,4 @@
   <text x="72" y="218" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400"><tspan fill="#A5AFBB">Studying at </tspan><tspan fill="#E6EDF3">FEU Institute of Technology</tspan><tspan fill="#A5AFBB"> · based in </tspan><tspan fill="#4C8DFF">Imus, Cavite.</tspan></text>
   <text x="72" y="267" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400"><tspan fill="#A5AFBB">I enjoy turning first sketches into </tspan><tspan fill="#4C8DFF">useful, working screens.</tspan></text>
 
-  <text x="72" y="365" fill="#4C8DFF" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="0.35">UX · Frontend · AI-assisted workflows</text>
 </svg>
