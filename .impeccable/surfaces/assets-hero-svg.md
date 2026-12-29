@@ -22,7 +22,7 @@ OWN-WORLD: A flat personal editorial header on solid charcoal-navy (#0D1117), wi
 
 STORY: The visitor reads Josephine's personal greeting, school and location, and how she likes to work, then can visit the portfolio.
 
-FIRST VIEWPORT: A 1280 by 420 flat dark banner with the exact personal copy left-aligned and generous open space on the right. Place three equal-width, square-cornered buttons below it; the portfolio action uses the blue fill, and LinkedIn and GitHub stay on dark slate. The separate About Me composition follows.
+FIRST VIEWPORT: A 1280 by 420 flat dark banner with the exact personal copy left-aligned and generous open space on the right. Place three equal-width, square-cornered buttons below it; the portfolio action uses the blue fill, and LinkedIn and GitHub stay on dark slate. Follow with a 1280 by 480 About Me section using the same solid palette and three flat, blue-accented slate cards.
 
 FORM: Spacious, left-aligned, flat personal header with exact supplied copy and no decorative effects.
 
