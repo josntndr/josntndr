@@ -1,66 +1,17 @@
 <svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" text-rendering="geometricPrecision">
-  <title id="title">Josephine Santander — creative developer and interface designer</title>
-  <desc id="desc">A dark studio portfolio banner with a blue-violet headline, a layered JS glass card, and three focus tags.</desc>
+  <title id="title">Hi, I'm Josephine Santander.</title>
+  <desc id="desc">I study at FEU Institute of Technology and I live in Imus, Cavite. I like taking an idea from a first sketch to a working screen. UX · Frontend · AI-assisted workflows. JS.</desc>
 
-  <defs>
-    <linearGradient id="accentGradient" x1="72" y1="0" x2="810" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#7C3AED"/>
-    </linearGradient>
-    <linearGradient id="glassSurface" x1="913" y1="90" x2="1155" y2="327" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#1B2438"/>
-      <stop offset="1" stop-color="#121827"/>
-    </linearGradient>
-    <radialGradient id="monogramGlow" cx="0" cy="0" r="1" gradientTransform="translate(1040 212) rotate(90) scale(180 245)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3B82F6" stop-opacity="0.28"/>
-      <stop offset="0.58" stop-color="#7C3AED" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#0B0F1A" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity="0.1" stroke-width="0.7"/>
-    </pattern>
-  </defs>
+  <rect width="1280" height="420" fill="#0D1117"/>
 
-  <rect width="1280" height="420" fill="#0B0F1A"/>
-  <rect width="1280" height="420" fill="url(#grid)" opacity="0.38"/>
-  <rect x="1.5" y="1.5" width="1277" height="417" rx="18" stroke="#334155" stroke-opacity="0.55" stroke-width="2"/>
-  <ellipse cx="1040" cy="212" rx="245" ry="180" fill="url(#monogramGlow)"/>
+  <text x="72" y="132" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.8">
+    <tspan fill="#E6EDF3">Hi, I'm </tspan><tspan fill="#4C8DFF">Josephine Santander.</tspan>
+  </text>
+  <path d="M72 157H148" stroke="#4C8DFF" stroke-width="3"/>
 
-  <text x="72" y="62" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="0.75">JOSEPHINE SANTANDER</text>
-  <text x="1208" y="62" fill="#AAB6C8" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0.75" text-anchor="end">CREATIVE DEVELOPER / INTERFACE DESIGNER</text>
-  <path d="M72 88H1208" stroke="#334155" stroke-opacity="0.8" stroke-width="1.5"/>
-  <path d="M72 111H130" stroke="url(#accentGradient)" stroke-width="4"/>
+  <text x="72" y="218" fill="#A5AFBB" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400">I study at FEU Institute of Technology and I live in Imus, Cavite.</text>
+  <text x="72" y="267" fill="#A5AFBB" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400">I like taking an idea from a first sketch to a working screen.</text>
 
-  <text x="72" y="142" fill="#60A5FA" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="1.8">IDEAS INTO INTERFACES</text>
-  <text x="72" y="211" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-2.2">Clear ideas.</text>
-  <text x="72" y="279" fill="url(#accentGradient)" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-2.2">Thoughtful interfaces.</text>
-  <text x="74" y="315" fill="#C3CCDA" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400">Designing useful digital products from first sketch to final ship.</text>
-
-  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="1.1">
-    <rect x="72" y="352" width="142" height="38" rx="19" fill="#151B2B" stroke="#3B82F6" stroke-opacity="0.48"/>
-    <text x="143" y="376" fill="#E2E8F0" text-anchor="middle">PRODUCT UX</text>
-    <rect x="230" y="352" width="142" height="38" rx="19" fill="#151B2B" stroke="#475569" stroke-opacity="0.72"/>
-    <text x="301" y="376" fill="#E2E8F0" text-anchor="middle">FRONTEND</text>
-    <rect x="388" y="352" width="166" height="38" rx="19" fill="#151B2B" stroke="#7C3AED" stroke-opacity="0.55"/>
-    <text x="471" y="376" fill="#E2E8F0" text-anchor="middle">AI WORKFLOWS</text>
-  </g>
-
-  <g transform="rotate(-5 1040 208)">
-    <rect x="922" y="104" width="260" height="238" rx="22" fill="#080D18" fill-opacity="0.9" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.5"/>
-    <rect x="910" y="92" width="260" height="238" rx="22" fill="url(#glassSurface)" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.5"/>
-    <path d="M928 103H1152" stroke="#E2E8F0" stroke-opacity="0.1" stroke-width="1.2"/>
-    <text x="940" y="128" fill="#D5DDEC" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="1.7">DESIGN × CODE</text>
-    <path d="M940 145H1140" stroke="#64748B" stroke-opacity="0.58" stroke-width="1.2"/>
-
-    <g stroke="#60A5FA" stroke-opacity="0.16" stroke-width="1.5" fill="none">
-      <path d="M937 171H982M937 182H1000M937 193H970"/>
-      <path d="M1082 171L1122 195L1082 219L1044 195L1082 171Z"/>
-      <path d="M1082 171V219M1044 195H1122"/>
-    </g>
-    <text x="1040" y="267" fill="#F1F5F9" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="116" font-weight="900" letter-spacing="-9" text-anchor="middle">JS</text>
-    <path d="M940 288H1140" stroke="#64748B" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="1040" y="310" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" text-anchor="middle">CREATIVE DEVELOPER</text>
-  </g>
-
-  <path d="M1174 76L1178.8 90.2L1193 95L1178.8 99.8L1174 114L1169.2 99.8L1155 95L1169.2 90.2L1174 76Z" fill="#FACC15"/>
+  <text x="72" y="365" fill="#4C8DFF" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="0.35">UX · Frontend · AI-assisted workflows</text>
+  <text x="958" y="274" fill="#4C8DFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="176" font-weight="900" letter-spacing="-13">JS</text>
 </svg>

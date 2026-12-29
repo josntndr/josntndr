@@ -11,19 +11,19 @@ Scope: the opening section in README.md, including its hero, top link row, and A
 Mode: Persuade.
 Audience: developers visiting Josephine Santander's GitHub profile.
 Job: understand her role and focus, then visit her portfolio first.
-Proof: use only the existing name, role, positioning line, focus labels, profile details, and public links.
+Proof: use only the supplied personal copy, location and school details, focus line, JS monogram, and public links.
 Constraints: keep images static and readable in GitHub's README; preserve factual copy and link destinations; add no project claims or metrics.
 
 ## Direction contract
 
 THESIS: Make the profile read as a clear introduction from a designer who builds: identify Josephine, show her promise, let developers scan her focus and profile details, then lead to the portfolio. Refuse dark faux-dashboard panels and decorative process widgets.
 
-OWN-WORLD: A premium dark developer studio: navy-black canvas, slate surfaces, soft off-white text, a blue-to-violet accent, and amber only for the star. Use a quiet grid, thin low-opacity borders, and a restrained glow. Keep every panel and button dark.
+OWN-WORLD: A flat personal editorial header on solid charcoal-navy (#0D1117), with off-white primary text, muted-gray secondary text, and one blue accent (#4C8DFF). Keep the JS monogram plain with open space around it. Use no gradients, glows, glass, grid, sparkles, pill shapes, or decorative code lines.
 
-STORY: The visitor sees Josephine's identity and role, reads her existing promise, scans location, education, current mode, and focus areas, then reaches the portfolio link.
+STORY: The visitor reads Josephine's personal greeting, school and location, how she likes to work, and her focus line, then can visit the portfolio.
 
-FIRST VIEWPORT: A 1280 by 420 banner with identity and role at the top, the two-line promise on the left, and a tilted dark glass JS card on the right. Place the filled blue-violet portfolio button first below it, followed by dark LinkedIn and GitHub buttons at the same height. Follow with a 1280 by 480 dark About Me composition containing its heading, intro, and three profile cards.
+FIRST VIEWPORT: A 1280 by 420 flat dark banner with the exact personal copy left-aligned and a plain blue JS monogram on the right. Place the portfolio, LinkedIn, and GitHub links below as square-cornered buttons. The separate About Me composition follows.
 
-FORM: Dark editorial studio header with generous spacing, static effects, and exact supplied copy.
+FORM: Spacious, left-aligned, flat personal header with exact supplied copy and no decorative effects.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

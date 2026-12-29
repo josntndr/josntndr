@@ -1,13 +1,7 @@
-<svg width="180" height="48" viewBox="0 0 180 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<svg width="180" height="44" viewBox="0 0 180 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">View portfolio</title>
   <desc id="desc">Open Josephine Santander's portfolio.</desc>
-  <defs>
-    <linearGradient id="buttonGradient" x1="1" y1="1" x2="179" y2="47" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#7C3AED"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="178" height="46" rx="12" fill="url(#buttonGradient)" stroke="#93C5FD" stroke-opacity="0.38" stroke-width="1.5"/>
-  <text x="17" y="30" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="0.65">VIEW PORTFOLIO</text>
-  <path d="M150 24H166M159 17L166 24L159 31" stroke="#F8FAFC" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="1" y="1" width="178" height="42" fill="#4C8DFF"/>
+  <text x="17" y="28" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="0.65">VIEW PORTFOLIO</text>
+  <path d="M150 22H166M159 15L166 22L159 29" stroke="#E6EDF3" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
 </svg>
