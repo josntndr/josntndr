@@ -79,7 +79,7 @@
 <div align="center">
 
 <a href="https://github.com/josntndr" title="View my GitHub profile">
-  <img width="100%" src="./assets/contributions.svg?v=1644-2026-12-31" alt="Josephine's official GitHub contribution calendar" />
+  <img width="100%" src="./assets/contributions.svg?v=1652-2026-12-31" alt="Josephine's official GitHub contribution calendar" />
 </a>
 
 <sub>Generated directly from GitHub · automatically checked every 30 minutes.</sub>
